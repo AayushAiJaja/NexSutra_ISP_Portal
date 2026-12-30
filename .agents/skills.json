@@ -1,0 +1,10 @@
+{
+  "entries": [
+    {
+      "path": ".agent_kits/nexsutra-agent-kits/skills/iot-common",
+      "include_only": [
+        "vvr-evidence-reporting"
+      ]
+    }
+  ]
+}

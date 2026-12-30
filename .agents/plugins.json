@@ -1,0 +1,11 @@
+{
+  "entries": [
+    {
+      "path": ".agent_kits/nexsutra-agent-kits/plugins",
+      "include_only": [
+        "nexsutra-iot-core",
+        "nexsutra-camera-kit"
+      ]
+    }
+  ]
+}

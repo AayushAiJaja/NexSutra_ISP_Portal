@@ -1,0 +1,6 @@
+[submodule ".neaf/neaf"]
+	path = .neaf/neaf
+	url = https://github.com/NexSutra/NexSutra_Engineering_Agentic_Framework.git
+[submodule ".agent_kits/nexsutra-agent-kits"]
+	path = .agent_kits/nexsutra-agent-kits
+	url = https://github.com/NexSutra/NexSutra_Agent_Kits.git

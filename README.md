@@ -50,3 +50,11 @@ Map each portal operation to an existing backend API before implementing it. Rec
 ## Status
 
 Initial scope and repository structure. The UI framework, API contracts, identity integration, and deployment packaging remain to be decided. No application implementation is included yet.
+
+## Engineering framework
+
+This repository uses [NEAF](https://github.com/NexSutra/NexSutra_Engineering_Agentic_Framework) for engineering governance and [NexSutra Agent Kits](https://github.com/NexSutra/NexSutra_Agent_Kits) for IoT and camera domain guidance. Both are pinned Git submodules.
+
+Initialize the dependencies with `git submodule update --init --recursive` and verify the pins with `git submodule status`. Read [AGENTS.md](AGENTS.md) and [project context](.agents/project-context.md) before work. See [plugin selection](.agents/plugins.json) and [skill selection](.agents/skills.json) for the applicable guidance.
+
+Use scoped tasks, risk-appropriate verification and independent review where required. Human acceptance and release decisions remain with the owner. The guidance does not technically enforce permissions.
